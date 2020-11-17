@@ -136,8 +136,7 @@ tomcat下载官方地址（建议下载8以下）：
 ```
 cd zookeeper-3.4.13/
 ```
-
-![image](https://yqfile.alicdn.com/4e5126d6b487a40224015e2faa32a62efbe9630f.png)
+![](https://yqfile.alicdn.com/4e5126d6b487a40224015e2faa32a62efbe9630f.png)![image](![](https://yqfile.alicdn.com/4e5126d6b487a40224015e2faa32a62efbe9630f.png))
 ②创建data文件夹(名称没有要求)
 
 ```
