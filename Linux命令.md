@@ -135,25 +135,9 @@ tomcat下载官方地址（建议下载8以下）：
 
 ```
 cd zookeeper-3.4.13/
-```
-![](https://yqfile.alicdn.com/4e5126d6b487a40224015e2faa32a62efbe9630f.png)![image](![](https://yqfile.alicdn.com/4e5126d6b487a40224015e2faa32a62efbe9630f.png))
-②创建data文件夹(名称没有要求)
-
-```
 mkdir data
-```
-
-![image](https://yqfile.alicdn.com/8bd9ab343bc19e88418dd2a8a60fc344da1a658a.png)
-③进入conf文件夹
-
-```
 cd conf/
-```
-
-![image](https://yqfile.alicdn.com/8b7e99a267f399e70c5fbbef934c43855538bf5a.png)
-④将zoo_sample.cfg复制一份并重命名为zoo.cfg
-
-```
+#将zoo_sample.cfg复制一份并重命名为zoo.cfg
 cp zoo_sample.cfg zoo.cfg
 ```
 
@@ -162,8 +146,8 @@ cp zoo_sample.cfg zoo.cfg
 ![image](https://yqfile.alicdn.com/ea43eafedd0f0b5370effb2556bd66880036c8dc.png)
 ⑥退出编辑并保存，进入bin目录
 ![image](https://yqfile.alicdn.com/f52ae218c7bac22bda95f1d1f42a910197abce8d.png)
-⑦启动zkServer.sh
-
+#启动zkServer.sh
+./zkServer.sh Start
 安装dubbo:
 
 1> 将dubbo-admin-2.5.4.war 包放在解压好的Tomcat的webapps 文件下
