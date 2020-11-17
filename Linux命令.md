@@ -139,14 +139,11 @@ mkdir data
 cd conf/
 #将zoo_sample.cfg复制一份并重命名为zoo.cfg
 cp zoo_sample.cfg zoo.cfg
-```
-![](https://yqfile.alicdn.com/71891b00518c8dfe57434610b948fe2fa31aaf7b.png)
-⑤修改zoo.cfg中dataDir路径为刚刚创建的data
-![](https://yqfile.alicdn.com/ea43eafedd0f0b5370effb2556bd66880036c8dc.png)
-⑥退出编辑并保存，进入bin目录
-![](https://yqfile.alicdn.com/f52ae218c7bac22bda95f1d1f42a910197abce8d.png)
+
+#修改zoo.cfg中dataDir路径为刚刚创建的data
 #启动zkServer.sh
 ./zkServer.sh Start
+```
 安装dubbo:
 
 1> 将dubbo-admin-2.5.4.war 包放在解压好的Tomcat的webapps 文件下
