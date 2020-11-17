@@ -18,7 +18,9 @@ service network restart  /  systemctl restart network   重启网卡
 
 vi   /etc/sysconfig/network-scripts/ ifcfg-ens33
 
-添加：IPADDR=192.168.1.107
+添加：
+`
+IPADDR=192.168.1.107
 ​NETMASK=255.255.255.0
 ​GATEWAY=192.168.1.1
 ONBOOT=yes
@@ -26,65 +28,41 @@ BOOTPROTO=static  把dhcp改为static
 DNS1=8.8.8.8
 DNS2=8.8.8.4
 DNS3=114.114.114.114
+`
 
 6：安装yum
 
 1：安装net-tools，因为该包中包含ifconfig命令：
-
-sudo yum install net-tools
-
+`sudo yum install net-tools
+#这样就可以用xshell 
 yum search ifconfig
-
-这样就可以用xshell 
-
+`
 2:安装yum
-
 1、在线下手动下载下载yum,下载后传输到虚拟机(http://yum.baseurl.org/download/3.4/)
-
-wget http://yum.baseurl.org/download/3.4/yum-3.4.3.tar.gz
-
-2、解压文件
+`wget http://yum.baseurl.org/download/3.4/yum-3.4.3.tar.gz
 
 tar zxvf yum-3.4.3.tar.gz
-
-3、创建配置文件(必须)，如果不创建yum.conf的话，下面运行./yummain.py install yum的话会报错
-
+#创建配置文件(必须)，如果不创建yum.conf的话，下面运行./yummain.py install yum的话会报错
 touch /etc/yum.conf
-
-4、切换目录并安装
-
 cd yum-3.4.3
-
 ./yummain.py install yum
-
-出现以上提示就证明yum已经安装成功了。
-
-5、查看版本
-
+#查看版本
 rpm -qa|grep yum
-
-6、更新
-
+#更新
 yum check-update
 yum -y update
-
-yum clean all
-
-7、更新说明！！！：
-
-Linux升级命令有两个分别是yum upgrade和yum update, 这个两个命令是有区别的:
-代码如下:
+#更新说明！！！：
+#Linux升级命令有两个分别是yum upgrade和yum update, 这个两个命令是有区别的:
+#代码如下:
 yum -y update
-升级所有包同时也升级软件和系统内核（慎用）
-
-代码如下:
+#升级所有包同时也升级软件和系统内核（慎用）
+#代码如下:
 yum -y upgrade
-只升级所有包，不升级软件和系统内核
-实验分别测试 yum -y upgrade和yum -y update
-
-9:yum安装rz、sz
-
+#只升级所有包，不升级软件和系统内核
+#实验分别测试 yum -y upgrade和yum -y update
+#yum安装rz、sz
 yum install -y lrzsz
+`
 
 # 二：安装tomcat
 
